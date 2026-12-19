@@ -175,7 +175,7 @@ noRich:
 	printf("\n#################  O P T I O N A L   H E A D E R  #################\n\n");
 	info("OPTIONAL HEADER			@-- 0x%X", pOptionalHeader);
 	info("Magic				@-- 0x%X", pOptionalHeader.Magic);
-	info(".text Size				@-- 0x%X", pOptionalHeader.SizeOfCode);
+	info("SizeOfCode				@-- 0x%X", pOptionalHeader.SizeOfCode);
 	info("Entry Point				@-- 0x%X", pOptionalHeader.AddressOfEntryPoint);
 	info("Base of Code			@-- 0x%X", pOptionalHeader.BaseOfCode);
 	info("Image Base				@-- 0x%X", pOptionalHeader.ImageBase);
